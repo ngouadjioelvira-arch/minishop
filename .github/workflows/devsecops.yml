@@ -37,3 +37,5 @@ jobs:
 
       - name: Lint CSS
         run: npm run lint:css
+              - name: Audit des dépendances d'outillage (npm audit)
+        run: npm audit --audit-level=high
